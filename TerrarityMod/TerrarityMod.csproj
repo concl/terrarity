@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<!-- Copy tModLoader.local.props.example to tModLoader.local.props in the repo root. -->
+	<Import Project="$(MSBuildThisFileDirectory)../tModLoader.local.props" />
+	<Import Project="$(TModLoaderPath)/tMLMod.targets" />
+
+	<!-- General -->
+	<PropertyGroup>
+		
+	</PropertyGroup>
+
+	<!-- References -->
+	<ItemGroup>
+		
+	</ItemGroup>
+
+</Project>

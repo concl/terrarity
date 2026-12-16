@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Set this to your Steam tModLoader installation folder, not ModSources. -->
+    <TModLoaderPath>C:\Program Files (x86)\Steam\steamapps\common\tModLoader</TModLoaderPath>
+  </PropertyGroup>
+</Project>

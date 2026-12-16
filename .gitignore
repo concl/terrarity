@@ -1,0 +1,21 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+
+# Packaged tModLoader mods
+*.tmod
+
+# Per-developer tModLoader installation path
+/tModLoader.local.props
+
+# Local IDE state and user settings
+.vs/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

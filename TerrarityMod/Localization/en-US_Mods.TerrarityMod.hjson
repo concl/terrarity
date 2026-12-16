@@ -1,0 +1,10 @@
+Mods: {
+	TerrarityMod: {
+		Items: {
+			SampleSword: {
+				DisplayName: Sample Sword
+				Tooltip: An outrageously powerful sword for testing Terrarity
+			}
+		}
+	}
+}
