@@ -8,3 +8,10 @@ Mods: {
 		}
 	}
 }
+
+Items: {
+	SampleSword: {
+		Tooltip: ""
+		DisplayName: Sample Sword
+	}
+}
